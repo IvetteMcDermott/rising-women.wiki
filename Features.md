@@ -14,9 +14,9 @@ My account: Open the options for Register and Login
 
 SignOut: Confirmation for this action.
 
-Rising Women: Brings you to home page
+Rising Women: Brings the user to home page
 
-Home: Brings you to home page
+Home: Brings the user to home page
 
 Meet the Mentors: Brings the user to list of mentors
 
