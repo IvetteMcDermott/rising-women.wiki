@@ -1,7 +1,42 @@
-Unregister user
+**Navbar**
 
-![image](https://user-images.githubusercontent.com/107407603/226339068-1f3bbffe-3036-4ba9-9552-7bdd52758546.png)
+_Unregister and Register user_
 
-Navbar
+Meet the Hackathon Team: Brings the user to the About Us page
 
-Meet the Hackathon Team: Brings you to the About Us page
+My account: Open the options for Register and Login
+            Register: Opens the form for signUp
+            Login: Opens the form for signIn
+
+Rising Women: Brings you to home page
+
+Home: Brings you to home page
+
+Meet the Mentors: Brings the user to list of mentors
+
+Become a Mentor: Open the form for apply to be a mentor
+
+**Footer**
+
+_Unregister and Register user_
+
+Meet the Hackathon Team: Brings the user to the About Us
+
+**Meet the Mentor Page**
+
+_Unregister User_
+
+Mentor card: View full profile: Brings user to the mentor's details page without access to their personal links
+
+_Register User_
+
+Mentor card: View full profile: Brings user to the mentor's details page access to their personal links
+
+**About us**
+
+_Unregister and Register user_
+
+Display the team information.
+
+
+
