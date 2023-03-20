@@ -1,3 +1,7 @@
+**General**
+
+Toast messages: Display according to the user actions.
+
 **Navbar**
 
 _Unregister and Register user_
@@ -7,6 +11,8 @@ Meet the Hackathon Team: Brings the user to the About Us page
 My account: Open the options for Register and Login
             Register: Opens the form for signUp
             Login: Opens the form for signIn
+
+SignOut: Confirmation for this action.
 
 Rising Women: Brings you to home page
 
